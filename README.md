@@ -1,5 +1,7 @@
 # Reflex Arcade
 
+[Launch Reflex Arcade ↗](https://aangell1.github.io/angell-labs/#reflex-arcade)
+
 Test your reactions, aim, memory and precision. Chase your local best or try today’s challenge.
 
 Open index.html in a recent browser. No install, server or network access is required.
